@@ -20,7 +20,7 @@ Then create the two required databases:
     create database blog_development;
     create database blog_test;
 
-Incidentally, please temporarily unset the root password on your local MySQL.
+Incidentally, please temporarily unset the root password on your local MySQL if you've already been using it for a while and you have a password. (If you just installed it, you don't need to do anything.)
 
 **Project settings**
 
